@@ -19,3 +19,7 @@
 - 来源：https://github.com/FortAwesome/Font-Awesome/blob/6.7.2/svgs/brands/apple.svg
 - 图标许可：CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。
 - 本地修改：将 SVG 贝塞尔路径转换为轻微挤出的三维轮廓，调整坐标和法线，赋予柔白发光材质。笔记本机身、键盘、屏幕、接口等由本项目建模；Apple 商标属于其所有者。
+
+## 试卷桌面彩蛋
+
+用户提供的原始六级页面保存于 `src/assets/desk/`：第2套页面 `cet6-june-2026.png`、四页带手写批注的试卷 `cet6-annotated-01.jpg` 至 `cet6-annotated-04.jpg`，以及作文笔记 `cet6-writing-notes.jpg`。点击桌上 A4 纸或显示器，打开六张原图组成的只读叠页阅读器；支持翻页和放大。显示器和三维纸面使用第2套页面，统一为米黄色纸面；不补写用户未提供的试题。
