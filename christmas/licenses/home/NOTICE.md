@@ -12,3 +12,10 @@
 - `antique-camera.json` 是同一 GLB 的 Base64 包装，用于当前 EdenX/TypeScript 配置下的本地资源加载。运行时不访问 GitHub。
 
 桌组、厨房、餐桌和展示柜框架是本项目组合设计，使用项目已有的书籍、灯、茶杯、茶壶、水晶球组件；不声称这些家具是上述作者的作品。
+
+## Mac 笔记本上的苹果标志
+
+- 苹果轮廓采用 Font Awesome Free 6.7.2 `brands/apple.svg`。Copyright 2024 Fonticons, Inc.
+- 来源：https://github.com/FortAwesome/Font-Awesome/blob/6.7.2/svgs/brands/apple.svg
+- 图标许可：CC BY 4.0，https://creativecommons.org/licenses/by/4.0/ 。
+- 本地修改：将 SVG 贝塞尔路径转换为轻微挤出的三维轮廓，调整坐标和法线，赋予柔白发光材质。笔记本机身、键盘、屏幕、接口等由本项目建模；Apple 商标属于其所有者。
