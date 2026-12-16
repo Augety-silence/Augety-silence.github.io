@@ -21,12 +21,14 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
+      - id: pages
+        uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
           name: ${{ env.PAGES_ARTIFACT }}
       - name: Wait for uploaded Pages artifact
+        id: artifact
         uses: actions/github-script@v7
         timeout-minutes: 2
         with:
@@ -43,6 +45,7 @@ jobs:
                 item.name === process.env.PAGES_ARTIFACT && !item.expired);
               if (artifacts.length === 1) {
                 core.info(`Pages artifact ready: ${artifacts[0].id}`);
+                core.setOutput('artifact_id', artifacts[0].id);
                 return;
               }
               if (artifacts.length > 1) throw new Error('Duplicate Pages artifacts');
@@ -50,6 +53,58 @@ jobs:
             }
             throw new Error('Uploaded Pages artifact did not become visible');
       - id: deploy
-        uses: actions/deploy-pages@v4
+        name: Deploy verified Pages artifact
+        uses: actions/github-script@v7
+        timeout-minutes: 8
+        env:
+          PAGES_ARTIFACT_ID: ${{ steps.artifact.outputs.artifact_id }}
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
         with:
-          artifact_name: ${{ env.PAGES_ARTIFACT }}
+          script: |
+            const { owner, repo } = context.repo;
+            const artifactId = Number(process.env.PAGES_ARTIFACT_ID);
+            if (!Number.isSafeInteger(artifactId) || artifactId <= 0)
+              throw new Error('Verified Pages artifact ID is missing');
+            // Use the verified workflow artifact directly; the job-scoped results
+            // service can temporarily return zero after the REST API is ready.
+            const token = await core.getIDToken();
+            core.setSecret(token);
+            const { data: deployment } = await github.request(
+              'POST /repos/{owner}/{repo}/pages/deployments', {
+                owner, repo, artifact_id: artifactId,
+                pages_build_version: context.sha, oidc_token: token,
+              });
+            const deploymentId = deployment.id || deployment.status_url?.split('/').pop() || context.sha;
+            core.setOutput('page_url', deployment.page_url || process.env.PAGES_BASE_URL);
+            let succeeded = false;
+            try {
+              for (let attempt = 0; attempt < 72; attempt++) {
+                await new Promise(resolve => setTimeout(resolve, 5000));
+                let result;
+                try {
+                  result = await github.request(
+                    'GET /repos/{owner}/{repo}/pages/deployments/{deployment_id}', {
+                      owner, repo, deployment_id: deploymentId,
+                    });
+                } catch (error) {
+                  if (error.status === 404 || error.status >= 500) continue;
+                  throw error;
+                }
+                const status = result.data.status;
+                core.info(`Pages deployment status: ${status}`);
+                if (status === 'succeed') {
+                  succeeded = true;
+                  core.setOutput('status', status);
+                  return;
+                }
+                if (['deployment_failed', 'deployment_perms_error', 'deployment_content_failed',
+                  'deployment_cancelled', 'deployment_lost'].includes(status))
+                  throw new Error(`Pages deployment failed: ${status}`);
+              }
+              throw new Error('Pages deployment did not finish within six minutes');
+            } finally {
+              if (!succeeded) await github.request(
+                'POST /repos/{owner}/{repo}/pages/deployments/{deployment_id}/cancel', {
+                  owner, repo, deployment_id: deploymentId,
+                }).catch(() => {});
+            }
