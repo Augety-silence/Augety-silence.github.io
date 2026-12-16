@@ -1,6 +1,10 @@
 const base=new URL('./',self.location.href);
 const privatePrefix=base.pathname+'private/';
 let key=null,manifestPromise=null,recoveryPromise=null,keyGeneration=0;
+const cipherCacheName='atelier-cipher-v1:'+base.pathname;
+const maxCipherCacheBytes=96*1024*1024,inFlightCiphers=new Map();
+const cipherCacheSizes=new Map();
+let cipherCachePromise=null,cacheWriteQueue=Promise.resolve();
 self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 const manifest=()=>{
@@ -23,12 +27,59 @@ async function importKey(value){
 }
 async function decrypt(path,using=key){
   const entry=(await manifest())[path];if(!entry)throw Error('文件不存在');
-  const response=await fetch(new URL('secure/'+entry.file,base),{cache:'no-store'});
-  if(!response.ok)throw Error('私人资产无法加载');
-  const bytes=new Uint8Array(await response.arrayBuffer());
+  const result=await cipherBytes(entry),bytes=result.bytes;
   const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(0,12),additionalData:new TextEncoder().encode(path)},using,bytes.slice(12));
+  // 只缓存通过摘要和GCM认证的密文；缓存故障不影响已解锁资源。
+  if(result.cache&&!result.cached)await storeCipher(result);
   const unpacked=new Blob([plain]).stream().pipeThrough(new DecompressionStream('gzip'));
   return new Response(unpacked,{headers:{'Content-Type':entry.type,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
+}
+async function trimCipherCache(cache){
+  let total=Array.from(cipherCacheSizes.values()).reduce((sum,size)=>sum+size,0);
+  for(const [url,size] of cipherCacheSizes){
+    if(total<=maxCipherCacheBytes)break;
+    await cache.delete(url);cipherCacheSizes.delete(url);total-=size;
+  }
+}
+function openCipherCache(){
+  if(cipherCachePromise)return cipherCachePromise;
+  const pending=(async()=>{
+    const cache=await caches.open(cipherCacheName),requests=await cache.keys();
+    const sizes=await Promise.all(requests.map(async request=>({url:request.url,
+      size:Number((await cache.match(request))?.headers.get('Content-Length'))||maxCipherCacheBytes})));
+    cipherCacheSizes.clear();for(const {url,size} of sizes)cipherCacheSizes.set(url,size);
+    await trimCipherCache(cache);return cache;
+  })().catch(error=>{if(cipherCachePromise===pending)cipherCachePromise=null;throw error});
+  cipherCachePromise=pending;return pending;
+}
+function storeCipher(result){
+  const pending=cacheWriteQueue.then(async()=>{
+    if(cipherCacheSizes.has(result.url))return;
+    await result.cache.put(result.url,new Response(result.bytes,{headers:{'Content-Type':'application/octet-stream','Content-Length':String(result.bytes.length)}}));
+    cipherCacheSizes.set(result.url,result.bytes.length);await trimCipherCache(result.cache);
+  }).catch(()=>{});
+  cacheWriteQueue=pending;return pending;
+}
+function cipherBytes(entry){
+  // 旧清单继续走原网络路径；只有内容寻址的新密文参与持久缓存。
+  const verified=typeof entry.sha256==='string'&&/^[a-f0-9]{64}$/.test(entry.sha256)&&entry.file===entry.sha256+'.enc';
+  const url=new URL('secure/'+entry.file,base).href;
+  if(inFlightCiphers.has(url))return inFlightCiphers.get(url);
+  const pending=(async()=>{
+    let cache=null;
+    if(verified){try{cache=await openCipherCache()}catch{}}
+    const valid=async bytes=>bytes.length===entry.bytes&&Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('')===entry.sha256;
+    if(cache){try{
+      const response=await cache.match(url);
+      if(response){const bytes=new Uint8Array(await response.arrayBuffer());if(await valid(bytes))return{bytes,cache,cached:true,url};await cache.delete(url);cipherCacheSizes.delete(url)}
+    }catch{cache=null}}
+    const response=await fetch(url,{cache:verified?'default':'no-store'});
+    if(!response.ok)throw Error('私人资产无法加载');
+    const bytes=new Uint8Array(await response.arrayBuffer());
+    if(verified&&!await valid(bytes))throw Error('私人密文校验失败');
+    return{bytes,cache,cached:false,url};
+  })().finally(()=>{if(inFlightCiphers.get(url)===pending)inFlightCiphers.delete(url)});
+  inFlightCiphers.set(url,pending);return pending;
 }
 self.addEventListener('message',event=>{
   const respond=value=>event.ports[0]?.postMessage(value);

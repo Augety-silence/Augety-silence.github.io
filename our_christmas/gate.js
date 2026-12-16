@@ -11,7 +11,7 @@ navigator.serviceWorker?.addEventListener('controllerchange',()=>{
 });
 try {
   if (!('serviceWorker' in navigator)) throw Error('unsupported');
-  await navigator.serviceWorker.register(new URL('worker.js',base),{scope:base.pathname,updateViaCache:'none'});
+  await navigator.serviceWorker.register(new URL('worker.js?v=2643d91a50f54900',base),{scope:base.pathname,updateViaCache:'none'});
   await navigator.serviceWorker.ready;
   if(!navigator.serviceWorker.controller) await new Promise((resolve,reject)=>{
     const ready=()=>{clearTimeout(timer);resolve()};
