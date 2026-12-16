@@ -28,7 +28,8 @@ async function importKey(value){
 async function decrypt(path,using=key,keepAlive){
   const entry=(await manifest())[path];if(!entry)throw Error('文件不存在');
   const result=await cipherBytes(entry),bytes=result.bytes;
-  const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(0,12),additionalData:new TextEncoder().encode(path)},using,bytes.slice(12));
+  // 密文只读；WebCrypto立即读取BufferSource，视图避免为每个资源复制整段密文。
+  const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.subarray(0,12),additionalData:new TextEncoder().encode(path)},using,bytes.subarray(12));
   // 只缓存通过摘要和GCM认证的密文；缓存故障不影响已解锁资源。
   if(result.cache&&!result.cached){
     const stored=storeCipher(result);

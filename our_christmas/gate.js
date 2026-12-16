@@ -11,7 +11,7 @@ navigator.serviceWorker?.addEventListener('controllerchange',()=>{
 });
 try {
   if (!('serviceWorker' in navigator)) throw Error('unsupported');
-  const registration=await navigator.serviceWorker.register(new URL('worker.js?v=70b987ade3d298fc',base),{scope:base.pathname,updateViaCache:'none'});
+  const registration=await navigator.serviceWorker.register(new URL('worker.js?v=77fcfeb44d1ce097',base),{scope:base.pathname,updateViaCache:'none'});
   registration.waiting?.postMessage({type:'activate'});
   const ready=await navigator.serviceWorker.ready;
   ready.active?.postMessage({type:'claim'});
