@@ -11,8 +11,10 @@ navigator.serviceWorker?.addEventListener('controllerchange',()=>{
 });
 try {
   if (!('serviceWorker' in navigator)) throw Error('unsupported');
-  await navigator.serviceWorker.register(new URL('worker.js?v=2643d91a50f54900',base),{scope:base.pathname,updateViaCache:'none'});
-  await navigator.serviceWorker.ready;
+  const registration=await navigator.serviceWorker.register(new URL('worker.js?v=e997a2ac81e783ed',base),{scope:base.pathname,updateViaCache:'none'});
+  registration.waiting?.postMessage({type:'activate'});
+  const ready=await navigator.serviceWorker.ready;
+  ready.active?.postMessage({type:'claim'});
   if(!navigator.serviceWorker.controller) await new Promise((resolve,reject)=>{
     const ready=()=>{clearTimeout(timer);resolve()};
     const timer=setTimeout(()=>{navigator.serviceWorker.removeEventListener('controllerchange',ready);reject(Error('timeout'))},15000);

@@ -85,6 +85,8 @@ self.addEventListener('message',event=>{
   const respond=value=>event.ports[0]?.postMessage(value);
   event.waitUntil((async()=>{
     try{
+      if(event.data?.type==='activate'){await self.skipWaiting();respond({ok:true});return}
+      if(event.data?.type==='claim'){await self.clients.claim();respond({ok:true});return}
       if(event.data?.type==='lock'){keyGeneration++;key=null;manifestPromise=null;recoveryPromise=null;respond({ok:true});return}
       if(event.data?.type!=='unlock')return;
       // 同一地址更新后仍可能运行旧 worker；新口令派生和资源清单须属于本次解锁。
