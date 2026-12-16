@@ -3,6 +3,12 @@ const base = new URL('./',location.href);
 const gate=document.querySelector('#gate'),home=document.querySelector('#home');
 const lock=document.querySelector('#lock'),status=document.querySelector('#status');
 const button=document.querySelector('#submit'),input=document.querySelector('#key');
+// 慢网络或后台标签可能在首次等待超时之后才接管；接管成功即可恢复入口。
+navigator.serviceWorker?.addEventListener('controllerchange',()=>{
+  if(!navigator.serviceWorker.controller)return;
+  if(button.textContent!=='打开中…')button.disabled=false;
+  if(status.textContent==='暂时无法连接，请刷新重试。')status.textContent='';
+});
 try {
   if (!('serviceWorker' in navigator)) throw Error('unsupported');
   await navigator.serviceWorker.register(new URL('worker.js',base),{scope:base.pathname,updateViaCache:'none'});
