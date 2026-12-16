@@ -25,12 +25,16 @@ async function importKey(value){
   const material=await crypto.subtle.importKey('raw',new TextEncoder().encode(value),{name:'PBKDF2'},false,['deriveKey']);
   return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:config.iterations,hash:config.hash},material,{name:'AES-GCM',length:256},false,['decrypt']);
 }
-async function decrypt(path,using=key){
+async function decrypt(path,using=key,keepAlive){
   const entry=(await manifest())[path];if(!entry)throw Error('文件不存在');
   const result=await cipherBytes(entry),bytes=result.bytes;
   const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(0,12),additionalData:new TextEncoder().encode(path)},using,bytes.slice(12));
   // 只缓存通过摘要和GCM认证的密文；缓存故障不影响已解锁资源。
-  if(result.cache&&!result.cached)await storeCipher(result);
+  if(result.cache&&!result.cached){
+    const stored=storeCipher(result);
+    // 认证后的密文写盘由事件保活，资源响应不排队等待缓存I/O。
+    if(keepAlive)keepAlive(stored);else await stored;
+  }
   const unpacked=new Blob([plain]).stream().pipeThrough(new DecompressionStream('gzip'));
   return new Response(unpacked,{headers:{'Content-Type':entry.type,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 }
@@ -92,7 +96,7 @@ self.addEventListener('message',event=>{
       // 同一地址更新后仍可能运行旧 worker；新口令派生和资源清单须属于本次解锁。
       const generation=++keyGeneration;key=null;manifestPromise=null;recoveryPromise=null;
       const candidate=await importKey(event.data.key);
-      const check=await decrypt('index.html',candidate);await check.text();
+      const check=await decrypt('index.html',candidate,pending=>event.waitUntil(pending));await check.text();
       if(generation!==keyGeneration)throw Error('会话已变更');
       key=candidate;respond({ok:true});
     }catch{respond({ok:false,error:'访问口令不正确，或私人资产暂时无法加载'})}
@@ -123,7 +127,7 @@ self.addEventListener('fetch',event=>{
   event.respondWith((async()=>{
     if(!key)await ensureKey();
     if(!key)return new Response('请先解锁个人版本',{status:401,headers:{'Cache-Control':'no-store'}});
-    try{return await decrypt(decodeURIComponent(url.pathname.slice(privatePrefix.length)))}
+    try{return await decrypt(decodeURIComponent(url.pathname.slice(privatePrefix.length)),key,pending=>event.waitUntil(pending))}
     catch{return new Response('文件无法读取',{status:404,headers:{'Cache-Control':'no-store'}})}
   })());
 });
