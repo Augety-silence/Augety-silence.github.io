@@ -5,9 +5,15 @@ self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 const manifest=()=>manifestPromise??=(fetch(new URL('secure/manifest.json',base),{cache:'no-store'}).then(response=>{if(!response.ok)throw Error('私人资产清单无法加载');return response.json()}));
 async function importKey(value){
-  if(typeof value!=='string'||!/^[A-Za-z0-9_-]{43}$/.test(value))throw Error('密钥无效');
-  const bytes=Uint8Array.from(atob(value.replace(/-/g,'+').replace(/_/g,'/')+'='),x=>x.charCodeAt(0));
-  return crypto.subtle.importKey('raw',bytes,{name:'AES-GCM'},false,['decrypt']);
+  if(typeof value!=='string'||!value.length||value.length>256)throw Error('访问口令无效');
+  const response=await fetch(new URL('secure/key.json',base),{cache:'no-store'});
+  if(!response.ok)throw Error('访问配置无法加载');
+  const config=await response.json();
+  if(config.version!==2||config.algorithm!=='PBKDF2'||config.hash!=='SHA-256'||config.iterations!==600000)throw Error('访问配置无效');
+  const encoded=config.salt.replace(/-/g,'+').replace(/_/g,'/');
+  const salt=Uint8Array.from(atob(encoded+'='.repeat((4-encoded.length%4)%4)),x=>x.charCodeAt(0));
+  const material=await crypto.subtle.importKey('raw',new TextEncoder().encode(value),{name:'PBKDF2'},false,['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:config.iterations,hash:config.hash},material,{name:'AES-GCM',length:256},false,['decrypt']);
 }
 async function decrypt(path,using=key){
   const entry=(await manifest())[path];if(!entry)throw Error('文件不存在');
@@ -26,7 +32,7 @@ self.addEventListener('message',event=>{
       if(event.data?.type!=='unlock')return;
       const candidate=await importKey(event.data.key);
       const check=await decrypt('index.html',candidate);await check.text();key=candidate;respond({ok:true});
-    }catch{respond({ok:false,error:'密钥不正确，或私人资产暂时无法加载'})}
+    }catch{respond({ok:false,error:'访问口令不正确，或私人资产暂时无法加载'})}
   })());
 });
 async function recoverKey(){
