@@ -6,13 +6,15 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="color-scheme" content="dark">
 <title>Our Christmas</title>
+<link rel="icon" type="image/x-icon" href="./favicon.ico">
 <style>
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body{margin:0;background:#18261f;color:#f2eee5;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
 main{min-height:100svh;display:grid;place-items:center;padding:32px 24px}
 .entry{width:min(320px,100%)}
-h1{margin:0 0 40px;font-family:Georgia,"Songti SC",serif;font-size:28px;line-height:1.25;font-weight:400}
+h1{margin:0 0 40px;font-family:Georgia,"Songti SC",serif;font-size:28px;line-height:1.25;font-weight:400;display:flex;align-items:center;gap:12px}
+.christmas-icon{width:30px;height:30px;flex:none;object-fit:contain}
 label{display:block;margin-bottom:10px;font-size:14px;color:#d0d6ce}
 input,button{font:inherit;min-height:48px;border-radius:4px}
 input{display:block;width:100%;padding:12px 14px;border:1px solid #708174;background:#1d2d24;color:#f2eee5;font-size:16px;caret-color:#eadbc0}
@@ -33,7 +35,7 @@ iframe{position:fixed;inset:0;width:100%;height:100dvh;border:0;background:#1826
 </head>
 <body>
 <main id="gate"><section class="entry" aria-labelledby="title">
-<h1 id="title">Our Christmas</h1>
+<h1 id="title"><img class="christmas-icon" src="./favicon.ico" width="30" height="30" alt="" aria-hidden="true">Our Christmas</h1>
 <form id="unlock">
 <label for="key">密码</label>
 <input id="key" type="password" autocomplete="current-password" spellcheck="false" aria-describedby="status" required>
