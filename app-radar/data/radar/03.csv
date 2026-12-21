@@ -1,0 +1,315 @@
+﻿黑名单 · ST搜索排除,,,,,,,,白名单 · ST搜索补充,,,,,,
+原黑名单来源 · 启用 Y 才排除,,,,,,296.0,,原白名单来源 · 启用 Y 才补入,,,,,,106.0
+UID,App 名称,发行商,原因,依据,人工备注,是否启用,,UID,App 名称,发行商,原因,依据,人工备注,是否启用
+5378c605830f782dbe0024fd,Appy Gamer – Games news,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55c505f502ac64f9c0002116,UC浏览器-随心搜·畅快看,Alibaba Group,同发行商中国/香港成员,关联成员：Alibaba.com - B2B marketplace,,Y
+53792b6a830f782dbe003b81,Sports Republic - Sport news & views,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55c50e1f02ac64f9c00023e8,StarMaker: Sing Karaoke Songs,Kunlun Games,原白名单直接保留,WL_v1 固定名单,,Y
+537b1117830f782dbe00a92c,Alibaba.com - B2B marketplace,Alibaba Group,Shopping 电商类目,4125 类目 = Shopping,,Y,,55c523b602ac64f9c0002a1b,bilibili,Bilibili,同发行商中国/香港成员,关联成员：Fate/Grand Order,,Y
+537b2ed2830f782dbe00b05c,"GLAMLIFE - Fashion, People & Lifestyle",ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55c5240f02ac64f9c0002a31,War Robots Multiplayer Battles,MY.GAMES,同发行商中国/香港成员,关联成员：War Robots Multiplayer Battles,,Y
+53977fda05bbc44e83000572,锤子时钟,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55d2ace202ac64a768000007,LINEマンガ,NAVER,同发行商中国/香港成员,"关联成员：ZEPETO: Avatar, Connect & Live",,Y
+551b9eb4d2d0593cda0ac9b6,FaceQ,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55d3a1a802ac64350a000dbf,7-Eleven,Seven & i Holdings,同发行商中国/香港成员,关联成员：7-Eleven,,Y
+553c2a9f92a1702133002aec,SHEIN,Shein Group,Shopping 电商类目,4125 类目 = Shopping,,Y,,56551c65fe55ad70150004ea,KFC,Yum! Brands,同发行商中国/香港成员,关联成员：KFC,,Y
+55bd86f6039744191c001838,Danmo - Beauty Snap Story Splicing Camera · Photos Become Film Video,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,56f3681f6e21064024011b66,"BIGO LIVE-Live Stream, Go Live",JOYY,原白名单直接保留,WL_v1 固定名单,,Y
+55c427bb02ac64f9c000175d,Appy Geek – Tech news,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,56fee3eff49ea42a540000d4,Burger King,Restaurant Brands International,同发行商中国/香港成员,关联成员：KFC,,Y
+55c50ed702ac64f9c0002427,抖音火山版,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,59278acc4ba46f3a270004f0,Shizuku,Ahammam Lahcen,同发行商中国/香港成员,关联成员：Shizuku,,Y
+55c51aac02ac64f9c0002767,News Republic - Breaking and Trending News,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,59d296dd60104c08ce201a27,Garena Free Fire,Sea Limited,同发行商中国/香港成员,关联成员：FC 온라인 M,,Y
+55c51eb802ac64f9c00028a1,AliExpress - Shopping App,阿里游戏-CNOB,Shopping 电商类目,4125 类目 = Shopping,,Y,,59dee20f4bd49d34db0a4b25,Last Shelter: Survival,Long Tech Network,同发行商中国/香港成员,关联成员：Rise of Castles: Ice and Fire,,Y
+55c5430302ac64f9c00031f5,锤子便签,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5b220c230e64c70b3e4d02d4,FC 온라인 M,Garena,同发行商中国/香港成员,关联成员：EA SPORTS FC Mobile Soccer,,Y
+55c56a4602ac64f9c00036ad,内涵段子-精选搞笑图片、视频,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5b5a6814befb8213d010b9d5,Rise of Castles: Ice and Fire,Long Tech Network,同发行商中国/香港成员,关联成员：Last Shelter: Survival,,Y
+55d14e5514ba6706b3020e30,Shopee,Sea Limited,Shopping 电商类目,4125 类目 = Shopping,,Y,,5e6a87133ea98330af9b46ed,あんさんぶるスターズ！！Music,Happy Elements,同发行商中国/香港成员,关联成员：あんさんぶるスターズ！！Music,,Y
+55d3a1a102ac64350a000705,今日头条,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5e8694de25186e479bf4dd24,EA SPORTS FC Mobile Soccer,Electronic Arts,同发行商中国/香港成员,关联成员：SimCity BuildIt,,Y
+55d93ad902ac645ad205c4ec,搞笑囧图,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5f3b76921392d052ebf0d0ca,Genshin Impact,miHoYo,同发行商中国/香港成员,关联成员：Honkai: Star Rail,,Y
+55d93b0302ac645ad2064358,好看图片-人气热图精选,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5f9b2a40ec1eca1e69caff3d,Last Fortress: Underground,Long Tech Network,同发行商中国/香港成员,关联成员：Last Shelter: Survival,,Y
+55d93b1702ac645ad206800a,我是吃货,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5fdd5ba1291123770f491fa7,King's Choice,ONEMT,同发行商中国/香港成员,关联成员：King's Choice,,Y
+55d93b4602ac645ad2070c2f,Global Editors Network,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5ff858542f52b00d1f0fe5db,Lineage2M,VNG,同发行商中国/香港成员,关联成员：Roblox,,Y
+55d93b5202ac645ad2073222,潮流车报,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6066f6078196ff1e8cf0c0df,WePlay - 線上桌遊吧,Weipai Network Technology,原白名单直接保留,WL_v1 固定名单,,Y
+55d93b5202ac645ad2073234,创意家居(图集),ByteDance,固定黑名单,BL_v1 固定名单,,Y,,611e413283e4d549abb62f73,Lineage W,VNG,同发行商中国/香港成员,关联成员：Roblox,,Y
+55d93b5702ac645ad2074083,精辟语录（微博、微信上最犀利的网友言论，让我们天天读些发人深省的句子，去哪儿都要做有内涵的人）,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,612646501d26b56e14e08ba8,Infinity Kingdom,YOOZOO Games,同发行商中国/香港成员,关联成员：Infinity Kingdom,,Y
+55d93b6002ac645ad2075a38,早晚必读的话（影响人一生的百家讲坛）,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,61a54e681800977bed4c561d,Arena of Valor,Garena,同发行商中国/香港成员,关联成员：FC 온라인 M,,Y
+55d93b7502ac645ad2079807,内涵漫画,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,61cd0ae8816da513fc88c2ea,Offline Music Player: Play MP3,BetterApp Tech,同发行商中国/香港成员,关联成员：Offline Music Player: Play MP3,,Y
+55d93b9002ac645ad207e7b4,今晚必看视频,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,622390aa2e0fa027dbdc26b8,Block Blast!,Hungry Studio,同发行商中国/香港成员,关联成员：Block Blast!,,Y
+55d93bae02ac645ad2083b30,笑多了会怀孕,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,62a17c64d4cf060ee448fb7f,MARVEL SNAP - Hero Card Game,Second Dinner,同发行商中国/香港成员,关联成员：MARVEL SNAP - Hero Card Game,,Y
+55d93ebb02ac645ad2112a7a,欢喜云同步工具,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,62f31a827bde8f2cc08ece08,ReelShort - Stream Drama & TV,Crazy Maple Studio,原白名单直接保留,WL_v1 固定名单,,Y
+55d9402a02ac645ad2157566,百科名医,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6309aca3d14df26d050cb6f3,Stick Hero: Tower Defense,Onesoft,同发行商中国/香港成员,关联成员：Gym Idle Clicker: Fitness Hero,,Y
+55d9406102ac645ad2161f8b,蛋花儿 - 简单分享新鲜笑料,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,638ee532480da915a62f0b34,Whiteout Survival,Century Games,同发行商中国/香港成员,关联成员：Family Farm Adventure®,,Y
+55d9412b02ac645ad218845f,锤子日历,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,644003faec3c11672a3a93a1,DramaBox - Stream Drama Shorts,Storymatrix,原白名单直接保留,WL_v1 固定名单,,Y
+5602be8a02ac64c857000096,Faceu激萌-你就这么好看,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6487e3b4cc5fdc79976d4dac,GoodShort - Short Dramas Hub,GoodNovel (Singapore New Reading Technology Pte. Ltd.),原白名单直接保留,WL_v1 固定名单,,Y
+560963c302ac64e5d800011e,今日话题-聊天有谈资，饭局有话题,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6539d116d2e5a9284e6a76e2,Legend of Mushroom,SparkGame,同发行商中国/香港成员,关联成员：Duck Survival,,Y
+5654840102ac6414440000d5,康护帮医生端,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,65420ddc25f2ff4bc070e4a1,Qwen Studio,Alibaba Group,同发行商中国/香港成员,关联成员：Alibaba.com - B2B marketplace,,Y
+5660f7d3e7d879a5590004bd,"TopBuzz News: Breaking, Local, Entertaining & FREE",ByteDance,固定黑名单,BL_v1 固定名单,,Y,,65c44359ff799c1cc1a4ce74,Gym Idle Clicker: Fitness Hero,Onesoft,同发行商中国/香港成员,关联成员：Stick Hero: Tower Defense,,Y
+5664cfbb02ac640d1a00003f,康护帮,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,65d5c34346b00723e5e77ebd,Age of Empires Mobile,Tencent,同发行商中国/香港成员,关联成员：WeChat,,Y
+56cbbce9d48401b048003405,TikTok,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6623af9fcca796390e11d485,SeaHaze: Create Your Story,SeaArt,同发行商中国/香港成员,关联成员：Galaxy Fleet: Alliance War,,Y
+576b1ee10211a616010003c7,火山直播- 高清直播互动交友社区,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6626a822a9cba85698402d6b,Zenless Zone Zero,miHoYo,同发行商中国/香港成员,关联成员：Genshin Impact,,Y
+5788fe060211a638b90002aa,珍新闻 - 优质新闻资讯阅读平台,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6642839b70541dbb64f131be,Heartopia,XD Inc.,同发行商中国/香港成员,关联成员：アズールレーン,,Y
+57af3c300211a673b3000076,西瓜视频,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,669f0d12ef93f3734e34e86a,NetShort - Popular Dramas & TV,NETSTORY,原白名单直接保留,WL_v1 固定名单,,Y
+5832e9d80211a6849d00007c,颜拍 - 自拍相机，语音识别趣味特效,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,66b1f458d72cf61108f8c2c6,Delta Force,Tencent,同发行商中国/香港成员,关联成员：WeChat,,Y
+5902fb3f0211a6bf380000e9,悟空问答 - 超火爆全民问答讨论社区,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,66b9f5e8af0c1cfe89312bb6,Kalliu Game World: Life Story,BabyBus,同发行商中国/香港成员,关联成员：Baby Panda's School Bus,,Y
+59939a4ad10b78346a9e54be,"LemoCam - Selfie, Fun Sticker, Beauty Camera",ByteDance,固定黑名单,BL_v1 固定名单,,Y,,66e650e736e60e102ffacfcc,Dramawave,Kunlun Games,原白名单直接保留,WL_v1 固定名单,,Y
+5a670f921146ee4e397a5fbb,好好学习-【听书阅读】随时随地得到新知识,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,66ea6074d5bd69b363a04011,Lands of Jail,IYAGAMES,同发行商中国/香港成员,关联成员：Wild Water World,,Y
+5a70fd680211a6c937c24bef,BuzzVideo（バズビデオ）,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,679f831ed2a29001fe74fb4e,Galaxy Defense: Fortress TD,CyberJoy Games,同发行商中国/香港成员,关联成员：Galaxy Defense: Fortress TD,,Y
+5b02f4759f479f4496ee7eef,Ulike - Define your selfie in,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,67bb93ed47b43a18952ffdfc,Kingshot,Century Games,同发行商中国/香港成员,关联成员：Family Farm Adventure®,,Y
+5b15f5088c445c51f8218430,TickTock-TikTok Live Wallpaper,TikTok Pte. Ltd.,固定黑名单,BL_v1 固定名单,,Y,,68498ade43283a19eb2c5a85,セルサバイバー - シューティングゲーム,Snap Brain Games,同发行商中国/香港成员,关联成员：董事長模擬器 - 逆襲人生当老闆 經營養成遊戲,,Y
+5b1b824adf738e7d01d0d88f,皮皮虾 - 年轻人聚集的内容互动社区,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,685a1c24509c8e070336fa53,Dicero!,Habby,同发行商中国/香港成员,关联成员：Survivor!.io,,Y
+5b398ed728a03f1ceddeffa1,巨量引擎,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6867593b74bb32631a5de0db,My Garden Tale,Modo Global,同发行商中国/香港成员,关联成员：My Garden Tale,,Y
+5b3c7d0569a2a01683786fab,Lark,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,689171dafefb75bbdea90476,Wool Crush™-Escape Traffic Jam,Astrasen Play,同发行商中国/香港成员,关联成员：Draw to Rescue - Draw the line,,Y
+5b8ccfcfe825030f633e851c,飞鱼CRM,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,689cf0b943283aa381362c1e,Hollywood Merge,Yotta Games,原白名单直接保留,WL_v1 固定名单,,Y
+5b9f044d2dde405970868b56,住小帮,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,690166950fd1f55c72d8b80a,Sword x Staff,Leiting Games,原白名单直接保留,WL_v1 固定名单,,Y
+5bba34d262013714caaf5d55,多闪,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,69340df4df84cd0b0b8487d8,The Cozy Florist,RiftSky Games,同发行商中国/香港成员,关联成员：The Cozy Florist,,Y
+5be8d8163d12527346c600f9,幸福里找房-买卖二手房新房租房找房平台,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,69396d41282f1609c72c2c73,Merge Teahouse,X.P. Games,同发行商中国/香港成员,关联成员：Merge Teahouse,,Y
+5bffe276a2750e57524184b9,刀光与少女,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,69646fa0ba804fb2a97c4be1,Family Farm Merge,Century Games,同发行商中国/香港成员,关联成员：Family Farm Adventure®,,Y
+5c04410c68fccf62fee246a0,放心投-广告管家,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,69722b5232bb7518f63aeb2b,Wild Water World,IYAGAMES,同发行商中国/香港成员,关联成员：Lands of Jail,,Y
+5c20a763a2750e0dacb921f6,脸拍,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,697ce87fe747652d8508a471,Popia - AI Stories & Creators,METASTONE,同发行商中国/香港成员,关联成员：Popia - AI Stories & Creators,,Y
+5c4828d1eba3796feec42ff3,UOKA有咔-质感生活相机,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,69911575152b1d66e97dac19,Hotel Legacy: Merge Game,Century Games,同发行商中国/香港成员,关联成员：Family Farm Adventure®,,Y
+5c57c61540bdd015a116b448,心图,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,69ba2d614e9b507c5020e40b,Salvage Empire,Sparkhaven HK Limited,同发行商中国/香港成员,关联成员：Salvage Empire,,Y
+5c60d09da393b663c98e11fa,幸福客-房产经纪人专业获客工具,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,69d42fc381c72e70a10438e8,CarLoop,AIM TOP GAME TECHNOLOGY LIMITED,同发行商中国/香港成员,关联成员：Pooking® - Billiards City,,Y
+5c64de00a17f94515103d788,Lark - Office Suite,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,69d9cf9918e2e289aa4260ee,Police Chief,Yotta Games,原白名单直接保留,WL_v1 固定名单,,Y
+5ce8986d5c6ace6cfae60aa6,CapCut: Video & Photo Editor,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,69df08e2962f792e3f2cb1a0,Idle Cat Gunner: Shooter RPG,Neptune,同发行商中国/香港成员,关联成员：무한의 계단,,Y
+5cf9f1a051a84e3956214caf,Ai学课堂-和教育,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,69ee3038b9d7f16d2963eeed,GOGO! Blast,Nebula Studio,原白名单直接保留,WL_v1 固定名单,,Y
+5cffe55d75d77d6fbaad239d,Ai学课堂,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,69ef0368a9254d89b3f9e759,Just Desserts: Revenge & Merge,Century Games,同发行商中国/香港成员,关联成员：Family Farm Adventure®,,Y
+5d1602983ea98373f47255d2,音跃球球,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a028368a961d2a05dcccbf6,Jigsaw Drop: Solitaire Puzzle,Runyou,同发行商中国/香港成员,关联成员：Jigsaw Drop: Solitaire Puzzle,,Y
+5d1ca28f5c6ace640c2648f5,像塑 - 抖音特效创作工具,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a05dd6771e5fa1a0e41477a,Food Hunt: Pixel Puzzle,Funfinity,同发行商中国/香港成员,关联成员：Fast Rescue 3D - Save Human,,Y
+5d269f26adf8b814c9b6784e,gogokid 英会話,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a152cb534eac1e18f5f730e,Zoo Prank: Crazy Animals,Onesoft,同发行商中国/香港成员,关联成员：Stick Hero: Tower Defense,,Y
+5d269f73512aed45e9656720,大力家长,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a2797ce01d8818767599c5e,Top Force,Century Games,同发行商中国/香港成员,关联成员：Family Farm Adventure®,,Y
+5d26eac95c6ace66f6a43bb6,番茄小说 - 热门漫剧全本小说电子书阅读器,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a3c9ffa3792592e818c39c6,Jam Bus:Sandfall,Nova Games Technology Limited,同发行商中国/香港成员,关联成员：Jam Bus:Sandfall,,Y
+5d42bd525c6ace69998a8c08,巨量创意-「跟我拍」营销视频创作神器,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a5d96bd0dab2da9cc66228f,Lordrush,Century Games,原白名单直接保留,WL_v1 固定名单,,Y
+5d7f9cc0d215216b3627d18d,TikTok AdStudio,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a63a1d502df2aaa821a2769,Halo Reels,Nutri Plaza,原白名单直接保留,WL_v1 固定名单,,Y
+5db3f01653998e3be6fcd082,锤子商城,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a6d85d927c4c2b4bbdb289e,Rotate Rings,Nebula Studio,原白名单直接保留,WL_v1 固定名单,,Y
+5dc7f78f5c6ace5e69c021cc,抖音商城-下单返积分、退货包运费,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a797ecf8b384032c551e569,Azur Promilia,蛮啾游戏,同发行商中国/香港成员,关联成员：Azur Promilia,,Y
+5dd80d68a0d33b4374209049,Wobble Man,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a8bd0030907e859ef17907f,NiceTV,KKM slimer club,原白名单直接保留,WL_v1 固定名单,,Y
+5e20e50fa649883c975fdc28,GoGoKid for Teacher,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a8f4d668bd3c3fa7d2a1e87,Aniimo,Pawprint Studio,同发行商中国/香港成员,关联成员：Aniimo,,Y
+5e27a5e5c9f4fd27bd784908,音跃球球：节奏达人,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6ab3ab391d8ae4802ed93da6,Last Combat: Z Shooter,Fansipan,同发行商中国/香港成员,关联成员：Summoners Era: Idle RPG Heroes,,Y
+5e3ee0a35c6ace652c1a1c28,루스터 디펜스,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6ac9eab7305175be6cce27e3,Flash TV,Kara Small Opal,原白名单直接保留,WL_v1 固定名单,,Y
+5e5763798e1aae4c02e6ad60,飞书会议,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55d9507602ac645ad219a76e,Webull: Investing & Trading,Webull Technologies,非中总部的头部出海公司,4H1dus 待复核 + 总部美国（集团属中国出海）,总部美国,Y
+5e5ea96c188dfd57c55b1f67,菠萝导学-老师端,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,66e8a025d0a297e0b9d830ba,Boom Blast: Doomsday,FunPlus,非中总部的头部出海公司,4H1dus 待复核 + 总部瑞士（集团属中国出海）,总部瑞士,Y
+5e5fe684be777b3761601464,Hypic - Photo Editor & AI Art,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,59a71013ed698535fafe4c3e,Guns of Glory,FunPlus,非中总部的头部出海公司,4H1dus 待复核 + 总部瑞士（集团属中国出海）,总部瑞士,Y
+5e6332eca4b143321f080344,超级挖坑大师!,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,58cabdd60211a61226000820,Monster Truck Go: Kids Racing,Yateland,非中总部的头部出海公司,4H1dus 待复核 + 总部香港（集团属中国出海）,总部香港,Y
+5e757a7ce97e4e6e70a9dca4,Video Connection—Lark Meetings,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,60afcafcd691a12d95e60ba0,The Legend of Neverland,Kunlun Games,非中总部的头部出海公司,4H1dus 待复核 + 总部香港（集团属中国出海）,总部香港,Y
+5e7ee1328cac0725c90a5318,OpenLanguage,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55eea24d02ac6408b1000158,CHARLES & KEITH,Charles & Keith,非中总部的头部出海公司,4H1dus 待复核 + 总部新加坡（集团属中国出海）,总部新加坡,Y
+5e9f4a2a1f53802825f4a4b7,飞书极速版,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5886c14d6917c90ade00172b,Dinosaur Farm Games for kids,Yateland,非中总部的头部出海公司,4H1dus 待复核 + 总部香港（集团属中国出海）,总部香港,Y
+5eaad0953ea983389110f5cb,永恒战场,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6b1bb1981712149100e79d0f,Jurassic Dig,Yateland,非中总部的头部出海公司,4H1dus 待复核 + 总部香港（集团属中国出海）,总部香港,Y
+5edab4b055499c045800f322,Journey Of Abyss,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5a28dfbcbe613142d136abf9,Excavator Games for Kids 2-5,Yateland,非中总部的头部出海公司,4H1dus 待复核 + 总部香港（集团属中国出海）,总部香港,Y
+5edcc1fb4d6fba6553a6b988,番茄畅听-海量小说音乐评书全场畅听,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55a8ac1202ac64b0e0000006,Train Builder Games for kids,Yateland,非中总部的头部出海公司,4H1dus 待复核 + 总部香港（集团属中国出海）,总部香港,Y
+5eeccc5518af5d7022b89e4f,抖店-抖音电商商家版,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,584a43150211a62a1400025f,Dinosaur Rescue Truck Games,Yateland,非中总部的头部出海公司,4H1dus 待复核 + 总部香港（集团属中国出海）,总部香港,Y
+5f117e2098d142666c7b1284,逐光：启航,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5d099e8b3e20220f4f79d50c,XTransfer,XTransfer Limited,非中总部的头部出海公司,4H1dus 待复核 + 总部香港/新加坡（集团属中国出海）,总部香港/新加坡,Y
+5f23dba6eafbc63bbbc2d3f5,Counter Attack,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,58421f439bb3772b48000094,Dinosaur Truck games for kids,Yateland,非中总部的头部出海公司,4H1dus 待复核 + 总部香港（集团属中国出海）,总部香港,Y
+5f2fa66c985b7d75f3a01c58,学浪,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,66f100dcc94fa410d324c407,Callie: Make Gifting Unique,INSPIRE X HK LIMITED,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5f3d0008cff1441460bfa6f9,逆空使命,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,61aefc40adc18f24db145660,泡泡玛特-POPMART盲盒潮玩手办衍生品及周边,POP MART,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5f3fcca69cc2fd0495efa23b,超鸡萌战队,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5f6f97a28336d82548864b52,MINISO,MINISO,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5f5b285d57f5003ef80b137f,飞书会议室签到板,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6163b43ae5f1a74aec73d8d8,XPARK,Transsion Holdings,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5f5b295957f5003ef80b13ea,飞书会议室控制器,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55d93be902ac645ad208e7f1,The Body Shop,The Body Shop,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5f8911304363595286e62465,Helo - Humor dan Trending,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55d93e7e02ac645ad21073c2,微店,Beijing Koudai Technology,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5f92451f2cfa1f7c01558501,勇士與旅途,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5c63656b6a9f823253de6dda,点淘-淘宝直播官方APP,Alibaba Group,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5fa5ba4e762ace7ad32828d1,游小帮,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55d93ea702ac645ad210ed0c,识货-购物之前要识货,ShizhiTransfer (Shanghai Shizhi Information Technology),品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5fabb2fcec1eca6ae2bb133e,六号特工:秘密任务,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,60e4110eb3ae2757d7f19f48,挖煤姬-24小时自动切煤,SIG Service,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5fb2a973b477b537f6303c73,飞书文档,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5c5911f49daa411dcb49b887,優品360,CIAO International Limited,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5fbecbae63e4970fde25dcea,神偷大师,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,58e6d5c30211a6231d00110c,小米有品,Xiaomi,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5fc742e99055a5029ff0b957,我用神器撸大树,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,559f031417e48e2ccc0036b3,PNS eShop,Watsons,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5fd4311bd2e5a925166fb819,射手大陆,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,5658512302ac644e53000008,京粉(京东联盟出品),JD.com,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5fda7deaa550fe7c5e6ecd4f,进击的木头,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,55d9404f02ac645ad215e8e9,安利,Amway,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5fe4244433aeba6d54f07d85,IAR Alpha,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6a4f1103b5ad866f0d654007,佳宝食品,KB SUPERMARKET HK LIMITED,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5fefd22a1e34a63f46332cc9,Fizzo - Novel & Drama,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,6255aa9edbaeca037cbf4bf9,龍豐集團,龍豐集團,品牌自营/零售/导购类App，不计入Shopping黑名单,用户2026-12-16裁定：Shopping黑名单剔除品牌自营、零售、导购类,2026-12-16 由黑名单迁移加白,Y
+5ff2d4d68c081a49752e84b7,兄弟你先撤,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+5ff2ee8ff83bff6e7fdc2f3c,肉肉的铁拳,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+5ffaa2cb4ccb80757b6333b1,翡翠大师,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+5fff61d41407053c206eccf6,老师我错了,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6003c07cc9c8446933cbff4b,鹿鹿酱-错题整理打印,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+60070988093af073960cf824,忍者上树,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+601140fe4d5c603e0eb1fcad,合合王国,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+60147f85fc49b2176bcc13c6,实验室特工,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+601b5bd9c7ccf35e8bb51593,Rex & Friends,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+603e3e613417b24509ed4738,星销客,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6042088b86471a6e20c83c47,主公别消我,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6048f4ce7e03040594d9937e,Mr. Bone,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+604a1dc020d9d0657bac617a,江湖我来也,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6054a7c28be14170b3e2d2bf,我搭桥贼溜,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+605848129332fc1b9a743d4f,滑板大冲关,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+605de27e82b5120e674c1622,侠客行不行 - 无双奇遇,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+605edf85f92d241f00ab508c,勇士与旅途,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6062fe123104693714e85e20,科二我最强,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6062fe123104693714e85e21,王蓝莓的幸福生活,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6066c89329212424fb90432a,我爬坡贼溜,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6067712da8eedb45b7253214,学浪老师版,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6068988574f2d3279e9e2ee4,合成即胜利,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+606f74fc4e58723416dceaf3,不休传说,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6075810a492391628b03e0ee,找消呢！,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+607aba3a821c7a6b2907f526,功夫奇遇記,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6089d4c1c368d5371cf2d4d4,元能失控 : 远征,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+608bb261be81d0640be7ae81,摸摸鱼,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+60964145e15b6e4a9ece2627,番茄作家助手,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+609ee8f37678a43609e3ef65,纸片镖局,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+60ae4db86c88391dec3a7b20,运货我最稳,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+60be7412a6a0ef39e05cd74a,红毯女王,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+60c1ca29180097323b5ef725,Lark Todo,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+60dd9ace98b1e56ea4904423,翡翠大師,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+60e1e27f58299001c23cf1a7,赶海吧老铁！,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6105a512adb9145927e78de4,大力辅导HD—小学生暑假学习好帮手,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6126b68fa8eedb14892894da,搬家大师,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6126e12cf4349947d5d230b7,梵花录-古风恋爱推理探案手游,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6127d035f390521ab37ce6e2,云米智慧屏助手,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+612fab4c73d0cd2038c4cff9,大力一起学HD,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+613848a1a748e8274a151ebf,Pixsoul - Criador de Arte App,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6148f92c1e0df8726353e6ae,摸摸鱼大乱斗,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6168a121aa367d69318b2d3d,我的家乡画,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6180ea40de6f5335f7edafbc,古董就是玩儿,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6180f793f5de045560ea9725,HATSUNE MIKU: COLORFUL STAGE!,SEGA CORPORATION,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+61839a66c48d08260097acdc,LimeShorts - Short Dramas & TV,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+618d8bb9bcae52503be655e7,二哈拆家王,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+618f6b60ffe18e044b3387ce,TikTok Shop Seller Center,TikTok Pte. Ltd.,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+61aace812cfa1f27480a2985,劈山大师,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+61b856d94f1f0d2aab714710,王蓝莓的机智生活,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+61bb0826cfb59d157162fe5c,抖音盒子-开启潮流生活,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+61c4344494dab64c01032566,小蓝的打工日常,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+61d9684343ec765d77eea171,李国富的小日子,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+61e2400915cab3777e5a5d53,智屏助手,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+61ecfa81cde97f64e5ac9bc8,FizzoToon-人気マンガを読める,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+61ed0259b61c512e4744be90,割草的100种方式,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+61f4d2feb7c4dc7a1d20627f,FizzoToon - 人気マンガを読める,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6217f8d5808bdb02f9e63be8,挖掘机好兄弟,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+621d23592abd3d4f7fb2b375,抖音来客,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+622206de4ca20765063a13f5,汽水音乐,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+622c1feda884aa156607378e,小悟空 - 抖音集团旗下AI产品,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6232536bf65ef4355e96cb91,猫语咖啡-模拟经营猫咖店,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+624489c2b3ae273cc8cf67b2,Ollie's Manor: Pet Farm Sim,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+627a14d5ef5a0d4999cef11d,聆镜,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+62809e75e0cdcd43d1cde4db,海绵乐队 - 随时随地哼唱成曲,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+62885e870105e64200654dc9,疯狂斗鸡场,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+62a31d964674376b5d759623,王铲铲的致富之路,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+62a57ed0c1c2157bf96c2725,大力空间,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+62c6adca950aa41844f94c6a,可颂,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+62df831b0a01756248d3015e,兔克的餐厅,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+63103f2aad4adb46adb4bb7e,Temu: Shop Like a Billionaire,PDD Holdings,Shopping 电商类目,4125 类目 = Shopping,,Y,,,,,,,,
+6325cc81c200212bf66de714,王炸炸炸山记,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+633577caab4ab87f68b2dc29,幸福美食街-美食烹饪,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6342f7b42c02a653bb8eafac,手机大师!,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+634ed511e97e4e4a910913a6,原始人别嚣张-原始人进化史,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+635a20427677c1386233eff9,MomoYo: Play and Build Games,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+63607726c86cbe286a33fb06,我不是废柴,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6364ea2f68948619f25880c9,Ragnarok X,Nuverse,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+636a305fec3c111df101afa1,古代收租日记,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+637b61ecf5d362583077a41d,我的喵会功夫,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+63800d79ced7f07e36a807bd,住好家-轻松住进美好家,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+638626f0e80ea13399b57196,鱼塘传奇,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+638e1908594b7b01df641140,疯狂牛仔！,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+63979969a98e610c53b652ca,王蓝莓的烧烤摊,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+639838be68bd7b7c9c3dbf4d,蜗牛快跑-怀旧蜗牛模拟养成游戏,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+63bdd31fa4c8245f6c541d70,咸鱼翻身啦,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+63c5a63cefc109303697e234,美食大作战-正版,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6414e50323f0f621ad471c3f,陶瓷手艺人,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+642fc2994b269054e4cc4a96,赛马也疯狂,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+64358200ba2c86171289d5d3,嘎嘎屯打工队,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+646d8586311ce50599c621d7,抖音销帮,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+64878a9b56b2750ce8f0618e,原始日记HD,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+64913a7d4bdb872cacfe81a1,我叫包大人,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+64beaa84bcccf85266ef9b92,王铲铲的运河梦,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+64c76128594b7b5c6bce5784,抖音精选-精挑细选独家好视频,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+64db1ba9cc9ba50d36b13f65,Dola: Asisten AI Cerdas,SPRING (SG),固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+64e7e96eaadc7714c4480932,Doubao,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+64f73aa0abf35e49e6bd8c52,ChitChop - 200+ robot AI,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+650092ac0a52934eab3eca57,常读小说 -  热门全本小说,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6514f4ed470975628c6f4423,螂的诱惑,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6549a35b896fa00f5f5574f8,小江湖,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+65565311dbe27a513379baad,文明推演,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+656a4d28a60d3716b467b950,有柿,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+658558f1e4662f3df44a48bb,AnyDoor: Aneka Dunia AI,SPRING (SG),固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6596354ddb971d3ab48d38f9,豆包爱学-字节跳动旗下AI学习助手,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+65ba8653c7499c1cb1b3ff8c,蛋花小说 - 热门短剧小说听书,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+65e60311b3ae27520b8957b6,PicPic：AIによる画像生成,SPRING (SG),固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+65f33a4972a0c16c3f5c0a15,猫箱 - 和心动 AI 探索剧情宇宙,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+65f461bcafee6c4f19ad974d,抖音直播伴侣-海量精彩直播,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+660edbc8950aa4645ed220e7,皮皮虾lite版 - 海量热门精彩短剧无限看,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+661529cd5d93cb7b1e2f9433,悟空浏览器-看短剧小说影视,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+662a49e7b0a985694a78aade,星绘 - 豆包旗下 AI 分身写真图片视频,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+663dd0a3acefd2181c24b815,番茄音乐（原畅听音乐）,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+664755253e282e7b1ef82bb9,TikTok Studio,TikTok Pte. Ltd.,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+66716dcc8f00770fcbd75960,Whee - TikTok Chat,TikTok Pte. Ltd.,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+66b20032df55f1c10ad9340f,即梦AI - 抖音旗下AI图片和视频工具,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+66c87b76aeb6cf4571406892,海绵音乐 - AI 为你写好歌,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+66f21499fef6054fe46cef2d,临选Pro,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6723f450df1c7243b7969945,AI抖音,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+673adbf164c2e22579ac34c7,Melolo - Drama Pendek & Shorts,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+674d45e1aa46e0c87bd3c16a,Start.ai - Empower AI creation,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+67c7fddc43283ac8b21404b0,红果小说-热门全本小说,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+67d0e21b2f32a35fc25959bd,PikoShow,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6806025d55af8dc017667736,识典古籍 - 自由阅读原版古书,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+685214d95c5adbb25ea98b14,红果短剧,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+687fc083a285c72968a8450f,小云雀 - 抢先体验Seedance2.0,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+688a812d2d1d80d336bc4caf,TikTok Pro - Events,TikTok Ltd.,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+68b6fab788280dd625b56b61,扣子 - 开启全新 Agent 体验,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+68e85f7dc279e70adf9b7307,BLEACH: Soul Resonance,Nuverse Games,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6912be0f1c822c4b6388d798,Plants on Fire: Clash & Defend,Nuverse Games,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+692846be5cf8ab0cddc26244,豆包输入法 - 豆包同款语音输入,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+692e95f68aebcf81ac3980ed,好货有佣,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6937199f9a6d860b97d3dd22,红果漫剧 - 热门精彩漫剧,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6937c29173265cc9c5e0aa52,AnyGen - AI Workspace,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+694bb31b2e14b35ed91508cb,PineDrama - Short Dramas,TikTok Pte. Ltd.,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6953cb8752f4a70a32b7dca3,Meegle,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+695d2cca010bad2a9e4b9b25,随变 - 抖音旗下原创角色互动社区,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+698b6b6c1f3d1a9325363d51,抖省省 - 抖音官方团购平台,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+69eaf28c632fc8f9b1dcf5b0,TRAE,SPRING (SG),固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+69f0cafce05c6a52fd1b9799,TRAE - 专业AI开发平台,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6ab204d4f8e174b666bf3a01,懂买车,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6adaf8f8f48c3bc9d10eb61e,TikTok Shop,TikTok Pte. Ltd.,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+6b04f7276fea9334b9bf3d8f,小豆 - 豆包旗下 AI 个人助理,ByteDance,固定黑名单,BL_v1 固定名单,,Y,,,,,,,,
+5e6b2b0f527ef10fff56fa7c,Lemon8 - Lifestyle Community,ByteDance,固定黑名单,全量明细 607676 rev160：发行商=ByteDance（字节自有 App）,,Y,,,,,,,,
+6437233445c8457b5c36cb1e,Crystal of Atlan,ByteDance,固定黑名单,全量明细 607676 rev160：发行商=ByteDance（字节自有 App）,,Y,,,,,,,,
+6a30b0a266fc4d1477ea40e6,RO仙境傳說：口袋戰記,ByteDance,固定黑名单,全量明细 607676 rev160：发行商=ByteDance（字节自有 App）,,Y,,,,,,,,
+63ba8e83dcf5493e8b84fb9e,星球：重启,ByteDance,固定黑名单,全量明细 607676 rev160：发行商=ByteDance（字节自有 App）,,Y,,,,,,,,
+69e6f00d4e4776828f4a8328,剪映专业版,ByteDance,固定黑名单,全量明细 607676 rev160：发行商=ByteDance（字节自有 App）,,Y,,,,,,,,
+66077e88f4f0744ebfe2c807,可颂-发现生活的100种可能,ByteDance,固定黑名单,全量明细 607676 rev160：发行商=ByteDance（字节自有 App）,,Y,,,,,,,,
+600acc59cb9d965b825abba0,航海王热血航线-正版授权,ByteDance,固定黑名单,全量明细 607676 rev160：发行商=ByteDance（字节自有 App）,,Y,,,,,,,,
+55d93b0902ac645ad206554e,1688,Alibaba Group,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+5631dfcb02ac64344b00010b,拼多多 - 多多买菜，百亿补贴,PDD Holdings,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+55d3a19f02ac64350a0003d2,Taobao,Alibaba Group,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+57dc01150211a6a8ec000020,DHgate-Online Wholesale Stores,DHgate,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+5eb213e7eb14d5100d00c7ad,Made-in-China B2B Trade Online,Focus Technology,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+54667c68d9491bd8a80007ee,YesStyle: K-Beauty Destination,YesStyle,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+608fb18fa60d37730bf73491,Voghion - Online shopping app,Voghion Tech,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+68ba9feabe2e7f5508cbc5f1,Hipobuy,"Southern Times International Trading Co., Ltd.",Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+66f100dcc94fa410d324c407,Callie: Make Gifting Unique,INSPIRE X HK LIMITED,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+55d3a19f02ac64350a0003c7,京东-又好又便宜,JD.com,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+560962e402ac64e5d8000059,得物 - 得到美好事物,Poizon Holding,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+61aefc40adc18f24db145660,泡泡玛特-POPMART盲盒潮玩手办衍生品及周边,POP MART,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+64cdb58ea9cba859b420aba2,KakoBuy,"Everyday Go Co., Limited Rm 12 19/F HO KING COML CTR 2-16 FA YUEN ST Mongkok 香港",Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+6987ecb815b68147df680fd8,ChilatShop,Chilat Shop,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+5536f2a54f9f610d55000007,LightInTheBox Online Shopping,LightInTheBox,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+67ad133b2085e4adf4ddf3de,Oopbuy: Shop China Direct,Openbuy开买科技,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+5f3dff57bac8c35f5e642414,Chicpoint - Fashion shopping,Chic World (HK) Technology,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+6a2d789db96e37ea112793e2,BoonBuy,Hong Kong Heliang Technology Limited,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+6a5ac8358aae919d579726c1,BBDBUY,bbdbuy,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+5f6f97a28336d82548864b52,MINISO,MINISO,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+5ec4dcdb188d2e2ba1bfcb0a,Womata,Ｗomata Online Shopping,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+6163b43ae5f1a74aec73d8d8,XPARK,Transsion Holdings,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+55d93be902ac645ad208e7f1,The Body Shop,The Body Shop,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+58c68e260211a614f80002e0,Fordeal - فورديل سوق الانترنت,Fordeal (Dora Inc),Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+55553787a55aa6b6c9023758,Banggood - Online Shopping,Banggood,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+688073cd4ba46fce62748679,Dollar Laos,"HONG KONG Eaetern Power Holding Co.,Limited",Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+6a0704eaf4c8048abcb2f7b8,ShareMall,ShareMall,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+5677680402ac64d1b9000007,LODA,anhetech,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+69bdf5031c5216912b6997f6,A Thu Thu,athuthu,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+55d93cbb02ac645ad20b53b9,yiwugo-B2B marketplace,Zhejiang Yiwugou E-commerce,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+63f576e27a2fb54331eea674,CurvLife,Firsple Limited,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+55f8d9457a5eb114a1020de6,KiKUU - Online Shopping App.,KiKUU,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+69e59ee77c6bab551c0b126b,JuJuBit: AI Custom 3D Shop,Tripo AI,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+6324c36ffa62d5113d5e8620,CNBUY!,Hong Kong Devision Group Limited,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+5a20c0347174d81fe04e1d80,CSSBuy,杭州西路电子商务有限公司,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+55d3a19f02ac64350a00046a,天猫 - 大牌折上折，下单返2%,Alibaba Group,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+55d93e7e02ac645ad21073c2,微店,Beijing Koudai Technology,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+5ec7aa070fb4c26b74a80dd1,小商品城-义乌货源批发采购网,义乌中国小商品城大数据有限公司,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+55d3a19f02ac64350a000461,唯品会,Vipshop,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+5467d2475d80ce1108004159,HKTVmall  online shopping,Hong Kong Television Network,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+5c63656b6a9f823253de6dda,点淘-淘宝直播官方APP,Alibaba Group,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+5ea905cf277f29105769ab35,京东特价版-省钱省心，好玩又便宜,JD.com,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+55d93ea702ac645ad210ed0c,识货-购物之前要识货,ShizhiTransfer (Shanghai Shizhi Information Technology),Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+60e4110eb3ae2757d7f19f48,挖煤姬-24小时自动切煤,SIG Service,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+5c5911f49daa411dcb49b887,優品360,CIAO International Limited,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+55d3a1a002ac64350a0006c1,苏宁易购,Suning Commerce Group,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+55d3a1a002ac64350a0005f3,当当-买书当然是当当,Dangdang,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+58e6d5c30211a6231d00110c,小米有品,Xiaomi,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+559f031417e48e2ccc0036b3,PNS eShop,Watsons,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+694cf6a2f20fdb0b46e25e15,京东AI购,JD.com,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+5658512302ac644e53000008,京粉(京东联盟出品),JD.com,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+55d93cf102ac645ad20beb5f,洋码头-全球海淘购物&优选折扣大牌奢侈品美妆,Ymatou,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+55d9404f02ac645ad215e8e9,安利,Amway,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+56ac559302ac641a4e00000a,网易严选 - 严选好物，用心生活,NetEase,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,
+6a4f1103b5ad866f0d654007,佳宝食品,KB SUPERMARKET HK LIMITED,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+6255aa9edbaeca037cbf4bf9,龍豐集團,龍豐集團,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,N,,,,,,,,
+5c19abde249f1f07c0ed20ec,爱客宝,深圳市小分子日用品有限公司,Shopping 电商类目,全量明细 607676 rev160：App IQ Category=Shopping,,Y,,,,,,,,

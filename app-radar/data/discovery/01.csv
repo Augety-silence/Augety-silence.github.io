@@ -1,0 +1,24 @@
+﻿项目,结果/说明
+结论,旧底表限定范围确实漏项；本轮已通过API动态发现并完成上月下载、全Ref分类核验。
+日期,2026-11-01至2026-11-30
+发现方式,无app_ids；服务端Publisher Country=China/Hong Kong且Is a Game=false；Unified月下载降序分页。
+候选完整性,5页，每页1000；末页尾部WW下载9475，截取WW下载严格>10000共4915；分页无重复、降序及边界回查通过。
+API动态候选数,4915
+全部候选Unified元数据覆盖,4915
+全部关联商店Ref元数据覆盖,9566
+任意Ref为游戏，排除,119
+非游戏但目标市场下载不超过10000,1622
+非游戏且目标市场下载>10000,3174
+其中在原CN/HK确认底表内,3134
+旧底表之外新增,40
+新增且关联商店发行商均CN/HK,10
+新增且存在跨国发行商混合，待归属复核,30
+目标市场,WW-CN-HK-RU-IN；按Unified销售接口复算
+下载一致性,全部4915候选的发现WW下载与销售接口WW下载一致，差异0
+归属说明,CN/HK筛选表示关联商店含中国/香港发行商，不自动等于全球品牌总部在中国。跨国混合30项单列复核。
+本轮未做,未拉这些新增App的完整12月指标；未覆盖原月报；MMM未重跑。
+名单发现API,https://api.sensortower.com/v1/unified/sales_report_estimates_comparison_attributes
+Unified元数据API,https://api.sensortower.com/v1/unified/apps
+商店元数据API,https://api.sensortower.com/v1/ios/apps ; https://api.sensortower.com/v1/android/apps
+月下载复算API,https://api.sensortower.com/v1/unified/sales_report_estimates
+原身份底表,[公开副本随包提供]

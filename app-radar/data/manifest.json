@@ -1,0 +1,170 @@
+[
+  {
+    "workbook": "radar",
+    "sheet_name": "使用说明",
+    "file": "radar/01",
+    "rows": 11,
+    "columns": 2,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": "行业映射",
+    "file": "radar/02",
+    "rows": 199,
+    "columns": 13,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": "黑白名单WIP",
+    "file": "radar/03",
+    "rows": 315,
+    "columns": 15,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": " ",
+    "file": "radar/04",
+    "rows": 0,
+    "columns": 0,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": "ST月报",
+    "file": "radar/05",
+    "rows": 4769,
+    "columns": 61,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": "投放月报",
+    "file": "radar/06",
+    "rows": 2602,
+    "columns": 9,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": "Ref映射",
+    "file": "radar/07",
+    "rows": 9162,
+    "columns": 5,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": "客户月报",
+    "file": "radar/08",
+    "rows": 825,
+    "columns": 3,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": "匹配分析",
+    "file": "radar/09",
+    "rows": 4769,
+    "columns": 32,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": "核心 Top 500",
+    "file": "radar/10",
+    "rows": 696,
+    "columns": 31,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": "新兴Top500",
+    "file": "radar/11",
+    "rows": 485,
+    "columns": 31,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": "   ",
+    "file": "radar/12",
+    "rows": 0,
+    "columns": 0,
+    "snapshot": true
+  },
+  {
+    "workbook": "radar",
+    "sheet_name": "客户池计算",
+    "file": "radar/13",
+    "rows": 1917,
+    "columns": 39,
+    "snapshot": true
+  },
+  {
+    "workbook": "blackwhite",
+    "sheet_name": "试验摘要",
+    "file": "blackwhite/01",
+    "rows": 30,
+    "columns": 2,
+    "snapshot": true
+  },
+  {
+    "workbook": "blackwhite",
+    "sheet_name": "黑名单缩量",
+    "file": "blackwhite/02",
+    "rows": 313,
+    "columns": 7,
+    "snapshot": true
+  },
+  {
+    "workbook": "blackwhite",
+    "sheet_name": "白名单增量",
+    "file": "blackwhite/03",
+    "rows": 107,
+    "columns": 11,
+    "snapshot": true
+  },
+  {
+    "workbook": "blackwhite",
+    "sheet_name": "调整后名单",
+    "file": "blackwhite/04",
+    "rows": 3138,
+    "columns": 7,
+    "snapshot": true
+  },
+  {
+    "workbook": "discovery",
+    "sheet_name": "核验摘要",
+    "file": "discovery/01",
+    "rows": 24,
+    "columns": 2,
+    "snapshot": true
+  },
+  {
+    "workbook": "discovery",
+    "sheet_name": "下载复算通过",
+    "file": "discovery/02",
+    "rows": 3175,
+    "columns": 12,
+    "snapshot": true
+  },
+  {
+    "workbook": "discovery",
+    "sheet_name": "新增40项",
+    "file": "discovery/03",
+    "rows": 41,
+    "columns": 12,
+    "snapshot": true
+  },
+  {
+    "workbook": "discovery",
+    "sheet_name": "全部候选审计",
+    "file": "discovery/04",
+    "rows": 4916,
+    "columns": 12,
+    "snapshot": true
+  }
+]
