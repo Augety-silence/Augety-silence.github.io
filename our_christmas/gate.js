@@ -1,7 +1,7 @@
 let currentKey = null;
 const base = new URL('./',location.href);
 const gate=document.querySelector('#gate'),home=document.querySelector('#home');
-const lock=document.querySelector('#lock'),status=document.querySelector('#status');
+const status=document.querySelector('#status');
 const button=document.querySelector('#submit'),input=document.querySelector('#key');
 // 慢网络或后台标签可能在首次等待超时之后才接管；接管成功即可恢复入口。
 navigator.serviceWorker?.addEventListener('controllerchange',()=>{
@@ -37,11 +37,13 @@ document.querySelector('#unlock').addEventListener('submit',async event=>{
   event.preventDefault();button.disabled=true;button.textContent='打开中…';input.removeAttribute('aria-invalid');status.textContent='';
   try{
     const key=input.value.trim();await ask('unlock',key);currentKey=key;input.value='';
-    home.src=new URL('private/index.html',base);home.hidden=false;lock.hidden=false;gate.hidden=true;status.textContent='';
+    home.src=new URL('private/index.html',base);home.hidden=false;gate.hidden=true;status.textContent='';
   }catch(error){status.textContent=error.message;input.setAttribute('aria-invalid','true');input.focus();currentKey=null}
   finally{button.disabled=false;button.textContent='进入'}
 });
-lock.addEventListener('click',async()=>{
-  currentKey=null;home.src='about:blank';home.hidden=true;lock.hidden=true;gate.hidden=false;
-  await ask('lock');input.focus();
+// 离开个人页面时清理本次会话。其他已打开的木屋可以自行恢复。
+window.addEventListener('pagehide', event => {
+  if (!currentKey || event.persisted) return;
+  currentKey = null;
+  navigator.serviceWorker.controller?.postMessage({type:'lock'});
 });
